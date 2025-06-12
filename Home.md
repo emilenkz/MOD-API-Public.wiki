@@ -1,1 +1,4 @@
-Welcome to the MOD-API-Public wiki!
+Welcome to the MOD-AP wiki!
+
+En cours de rédaction, merci.
+
